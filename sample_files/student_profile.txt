@@ -1,0 +1,27 @@
+STUDENT PROFILE
+Name: Ananya Sharma
+Age: 19
+Current Program: B.Sc. Computer Science, 2nd year
+Institution: Greenfield Institute of Technology
+CGPA: 8.4 / 10
+
+Interests:
+- Artificial intelligence and chatbots
+- Building web applications
+- Data visualization
+- Photography (hobby)
+
+Strengths: Python programming, logical thinking, mathematics, teamwork
+Weak areas: Public speaking, database design, time management before exams
+
+Skills: Python (good), HTML/CSS (good), JavaScript (basic), SQL (basic), Excel (good)
+
+Career Goals:
+- Become an AI / Machine Learning engineer
+- Work at a product company or a research lab after graduation
+- Pursue a master's degree abroad (interested in Germany or Canada)
+
+Constraints:
+- Can study about 2 hours per day besides college
+- Prefers online / hybrid courses
+- Looking for scholarships because family budget is limited

@@ -1,0 +1,14 @@
+{
+  "student": "Rahul Verma",
+  "stream": "B.Com 3rd year",
+  "interests": ["finance", "stock markets", "startups", "excel", "marketing"],
+  "skills": {"excel": "advanced", "accounting": "good", "communication": "good", "python": "beginner"},
+  "career_goals": ["Financial Analyst", "Start my own business"],
+  "preferred_learning_mode": "weekend / online",
+  "available_hours_per_week": 8,
+  "budget": "low - looking for free or scholarship based programs",
+  "questions": [
+    "Which courses should I take to move from commerce into data analytics?",
+    "How can I build a startup-ready skill set in one year?"
+  ]
+}
